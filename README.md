@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Animated spring sonata: sakura tree, moving violin bow sending air waves, and piano keys creating water ripples" width="100%"/>
+<img src="https://raw.githubusercontent.com/MidNaiT02/MidNaiT02/main/assets/banner.svg?v=5bb3ac8" alt="Animated spring sonata: sakura tree, moving violin bow sending air waves, and piano keys creating water ripples" width="100%"/>
 
 [**▶ Open the interactive Spring Sonata**](https://midnait02.github.io/MidNaiT02/) · Play all 88 piano keys, create water ripples, and watch Kaori’s particle farewell.
 
