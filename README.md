@@ -48,35 +48,37 @@ This page is my score: still being written, revised, and occasionally played in 
 
 The hotel booking system is my main ongoing piece. It brings together room availability and date-range booking logic, KZ/RU/EN localisation, four interface themes, staff roles, an admin panel, and audit logging.
 
+<!-- Replace your "📈 Performance" and "🌙 Contribution Sonata" sections with this -->
+
 ## 📈 Performance
 
-<div align="center">
+<p align="center">
+  <img src="assets/stats.svg" alt="Performance stats" width="49%" />
+  <img src="assets/langs.svg" alt="Favourite instruments" width="49%" />
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MidNaiT02&show_icons=true&hide_border=true&bg_color=fff5f8&title_color=c96a90&text_color=5b4a6b&icon_color=8ec5e8&border_radius=14&custom_title=Performance%20Stats" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MidNaiT02&layout=compact&hide_border=true&bg_color=fff5f8&title_color=c96a90&text_color=5b4a6b&border_radius=14&custom_title=Favourite%20Instruments" alt="Most used languages"/>
-
-<img src="https://streak-stats.demolab.com?user=MidNaiT02&hide_border=true&background=fff5f8&ring=e58fae&fire=e58fae&currStreakLabel=c96a90&sideLabels=5b4a6b&currStreakNum=5b4a6b&sideNums=5b4a6b&dates=a89aa6&border_radius=14" alt="GitHub streak statistics"/>
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MidNaiT02&hide_border=true&background=fff5f8&ring=e58fae&fire=e58fae&currStreakLabel=c96a90&sideLabels=5b4a6b&currStreakNum=5b4a6b&sideNums=5b4a6b&dates=a89aa6&border_radius=14" alt="GitHub streak" width="49%" />
+</p>
 
 ## 🌙 Contribution Sonata
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MidNaiT02/MidNaiT02/output/github-snake.svg" alt="Sakura contribution snake" width="100%" />
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MidNaiT02/MidNaiT02/output/github-snake-dark.svg"/>
-  <img alt="Sakura contribution snake" src="https://raw.githubusercontent.com/MidNaiT02/MidNaiT02/output/github-snake.svg" width="100%"/>
-</picture>
+<p align="center">
+  <img src="assets/activity.svg" alt="Contribution activity" width="100%" />
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MidNaiT02&bg_color=fff5f8&color=c96a90&line=e58fae&point=8ec5e8&area=true&area_color=f9d0de&hide_border=true&title_color=c96a90&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
+<p align="center">
+  <a href="https://github.com/MidNaiT02/MidNaiT02/blob/main/assets/footer.svg">
+    <img src="https://github.com/MidNaiT02/MidNaiT02/raw/main/assets/footer.svg" alt="Falling sakura petals — thanks for stopping by" width="100%" />
+  </a>
+</p>
 
-<br/>
-
-<img src="assets/footer.svg" width="100%" alt="Falling sakura petals — thanks for stopping by"/>
-
-*Even a quiet week is part of the music.* 🌸
-
-</div>
+<!-- The italic "Even a quiet week is part of the music." line is removed:
+     the footer banner already says it. -->
 
 ## ✨ Encore
 
