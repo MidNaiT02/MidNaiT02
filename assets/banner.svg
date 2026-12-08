@@ -1,116 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Spring banner with cherry blossoms, a music staff, piano keys, and the name Akzhigitov Abilkaiyr">
-  <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%"   stop-color="#FFF5F7"/>
-      <stop offset="45%"  stop-color="#FFE7EF"/>
-      <stop offset="100%" stop-color="#F7D9E3"/>
-    </linearGradient>
-    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
-      <stop offset="0%"   stop-color="#FFF1D6" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#FFF1D6" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="blossom" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%"   stop-color="#FFD1E0"/>
-      <stop offset="100%" stop-color="#F5A9C4"/>
-    </linearGradient>
-    <g id="petal">
-      <path d="M0,0 C6,-8 14,-6 14,2 C14,10 6,14 0,10 C-6,14 -14,10 -14,2 C-14,-6 -6,-8 0,0 Z"
-            fill="url(#blossom)" opacity="0.55"/>
-    </g>
-    <g id="fivepetal">
-      <circle cx="0"   cy="-11" r="8" fill="url(#blossom)" opacity="0.7"/>
-      <circle cx="10"  cy="-3"  r="8" fill="url(#blossom)" opacity="0.7"/>
-      <circle cx="7"   cy="9"   r="8" fill="url(#blossom)" opacity="0.7"/>
-      <circle cx="-7"  cy="9"   r="8" fill="url(#blossom)" opacity="0.7"/>
-      <circle cx="-10" cy="-3"  r="8" fill="url(#blossom)" opacity="0.7"/>
-      <circle cx="0"   cy="0"   r="4.5" fill="#FFF1D6" opacity="0.9"/>
-    </g>
-  </defs>
-
-  <rect width="1200" height="300" fill="url(#sky)"/>
-  <circle cx="1010" cy="60" r="150" fill="url(#sun)"/>
-  <rect y="200" width="1200" height="100" fill="#FBE3EC" opacity="0.4"/>
-
-  <g transform="translate(95,55) scale(1.5)"><use href="#fivepetal"/></g>
-  <g transform="translate(140,125) scale(1.1)"><use href="#fivepetal"/></g>
-  <g transform="translate(55,145) scale(1.2)"><use href="#fivepetal"/></g>
-  <g transform="translate(1110,50) scale(1.4)"><use href="#fivepetal"/></g>
-  <g transform="translate(1055,120) scale(1.0)"><use href="#fivepetal"/></g>
-  <g transform="translate(1150,145) scale(1.15)"><use href="#fivepetal"/></g>
-
-  <g>
-    <use href="#petal" transform="translate(250,70) rotate(18)"/>
-    <use href="#petal" transform="translate(360,150) rotate(-32)"/>
-    <use href="#petal" transform="translate(470,55) rotate(72)"/>
-    <use href="#petal" transform="translate(580,135) rotate(-12)"/>
-    <use href="#petal" transform="translate(700,60) rotate(48)"/>
-    <use href="#petal" transform="translate(820,145) rotate(-58)"/>
-    <use href="#petal" transform="translate(930,60) rotate(22)"/>
-    <use href="#petal" transform="translate(300,185) rotate(90)"/>
-    <use href="#petal" transform="translate(650,190) rotate(-20)"/>
-  </g>
-
-  <g stroke="#E9B8CB" stroke-width="1" opacity="0.3">
-    <line x1="150" y1="86"  x2="1050" y2="86"/>
-    <line x1="150" y1="96"  x2="1050" y2="96"/>
-    <line x1="150" y1="106" x2="1050" y2="106"/>
-    <line x1="150" y1="116" x2="1050" y2="116"/>
-    <line x1="150" y1="126" x2="1050" y2="126"/>
-  </g>
-  <g fill="#9BC4E2" opacity="0.7">
-    <ellipse cx="240" cy="116" rx="7" ry="5" transform="rotate(-18 240 116)"/>
-    <rect x="245" y="76" width="2.2" height="42"/>
-    <ellipse cx="420" cy="106" rx="7" ry="5" transform="rotate(-18 420 106)"/>
-    <rect x="425" y="66" width="2.2" height="42"/>
-    <ellipse cx="790" cy="126" rx="7" ry="5" transform="rotate(-18 790 126)"/>
-    <rect x="795" y="86" width="2.2" height="42"/>
-    <ellipse cx="960" cy="96" rx="7" ry="5" transform="rotate(-18 960 96)"/>
-    <rect x="965" y="56" width="2.2" height="42"/>
-  </g>
-
-  <text x="600" y="185" text-anchor="middle"
-        font-family="Georgia, 'Times New Roman', serif" font-size="58"
-        fill="#6B5B6E" letter-spacing="3">Akzhigitov Abilkaiyr</text>
-  <text x="600" y="220" text-anchor="middle"
-        font-family="Georgia, 'Times New Roman', serif" font-size="17"
-        font-style="italic" fill="#C9557B" letter-spacing="1.5">
-    Information Systems · KBTU · Almaty
-  </text>
-
-  <g transform="translate(0,234)">
-    <rect width="1200" height="66" fill="#FFFFFF" opacity="0.92"/>
-    <g stroke="#F3D3DE" stroke-width="1.2">
-      <line x1="30" y1="0" x2="30" y2="66"/><line x1="60" y1="0" x2="60" y2="66"/>
-      <line x1="90" y1="0" x2="90" y2="66"/><line x1="120" y1="0" x2="120" y2="66"/>
-      <line x1="150" y1="0" x2="150" y2="66"/><line x1="180" y1="0" x2="180" y2="66"/>
-      <line x1="210" y1="0" x2="210" y2="66"/><line x1="240" y1="0" x2="240" y2="66"/>
-      <line x1="270" y1="0" x2="270" y2="66"/><line x1="300" y1="0" x2="300" y2="66"/>
-      <line x1="330" y1="0" x2="330" y2="66"/><line x1="360" y1="0" x2="360" y2="66"/>
-      <line x1="390" y1="0" x2="390" y2="66"/><line x1="420" y1="0" x2="420" y2="66"/>
-      <line x1="450" y1="0" x2="450" y2="66"/><line x1="480" y1="0" x2="480" y2="66"/>
-      <line x1="510" y1="0" x2="510" y2="66"/><line x1="540" y1="0" x2="540" y2="66"/>
-      <line x1="570" y1="0" x2="570" y2="66"/><line x1="600" y1="0" x2="600" y2="66"/>
-      <line x1="630" y1="0" x2="630" y2="66"/><line x1="660" y1="0" x2="660" y2="66"/>
-      <line x1="690" y1="0" x2="690" y2="66"/><line x1="720" y1="0" x2="720" y2="66"/>
-      <line x1="750" y1="0" x2="750" y2="66"/><line x1="780" y1="0" x2="780" y2="66"/>
-      <line x1="810" y1="0" x2="810" y2="66"/><line x1="840" y1="0" x2="840" y2="66"/>
-      <line x1="870" y1="0" x2="870" y2="66"/><line x1="900" y1="0" x2="900" y2="66"/>
-      <line x1="930" y1="0" x2="930" y2="66"/><line x1="960" y1="0" x2="960" y2="66"/>
-      <line x1="990" y1="0" x2="990" y2="66"/><line x1="1020" y1="0" x2="1020" y2="66"/>
-      <line x1="1050" y1="0" x2="1050" y2="66"/><line x1="1080" y1="0" x2="1080" y2="66"/>
-      <line x1="1110" y1="0" x2="1110" y2="66"/><line x1="1140" y1="0" x2="1140" y2="66"/>
-      <line x1="1170" y1="0" x2="1170" y2="66"/>
-    </g>
-    <g fill="#F5B8CD">
-      <rect x="42" y="0" width="16" height="40" rx="3"/><rect x="102" y="0" width="16" height="40" rx="3"/>
-      <rect x="192" y="0" width="16" height="40" rx="3"/><rect x="252" y="0" width="16" height="40" rx="3"/>
-      <rect x="282" y="0" width="16" height="40" rx="3"/><rect x="372" y="0" width="16" height="40" rx="3"/>
-      <rect x="432" y="0" width="16" height="40" rx="3"/><rect x="522" y="0" width="16" height="40" rx="3"/>
-      <rect x="582" y="0" width="16" height="40" rx="3"/><rect x="612" y="0" width="16" height="40" rx="3"/>
-      <rect x="702" y="0" width="16" height="40" rx="3"/><rect x="762" y="0" width="16" height="40" rx="3"/>
-      <rect x="852" y="0" width="16" height="40" rx="3"/><rect x="912" y="0" width="16" height="40" rx="3"/>
-      <rect x="942" y="0" width="16" height="40" rx="3"/><rect x="1032" y="0" width="16" height="40" rx="3"/>
-      <rect x="1092" y="0" width="16" height="40" rx="3"/><rect x="1182" y="0" width="16" height="40" rx="3"/>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="title desc">
+<title id="title">Abilkaiyr Akzhigitov — Information Systems · KBTU</title>
+<desc id="desc">Pastel spring sky, drifting cherry blossom petals, musical notes and piano keys.</desc>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdeaf1"/><stop offset="1" stop-color="#dcebf9"/></linearGradient>
+  <radialGradient id="sun"><stop offset="0" stop-color="#fff7e6"/><stop offset="1" stop-color="#ffe3ec" stop-opacity="0"/></radialGradient>
+  <path id="petal" d="M0,-8 C6,-10 11,-2 7,5 C5,8 2,9 0,6 C-2,9 -5,8 -7,5 C-11,-2 -6,-10 0,-8Z"/>
+</defs>
+<style>
+  .fall { animation: fall 12s linear infinite; transform-box:fill-box; transform-origin:center; }
+  .f2 { animation-delay:-4s; animation-duration:15s }
+  .f3 { animation-delay:-8s; animation-duration:18s }
+  .note { animation: float 5s ease-in-out infinite; }
+  .key { animation: key 8s ease-in-out infinite; }
+  @keyframes fall { from { transform:translate(0,-35px) rotate(0deg); opacity:0 } 12% {opacity:.9} to {transform:translate(80px,330px) rotate(340deg); opacity:0} }
+  @keyframes float { 0%,100% {transform:translateY(0);opacity:.65} 50% {transform:translateY(-12px);opacity:1} }
+  @keyframes key { 0%,7%,100% {fill:#fffafc} 3% {fill:#f4a9c3} }
+  @media (prefers-reduced-motion:reduce) { .fall,.note,.key { animation:none } }
+</style>
+<rect width="1000" height="300" fill="url(#sky)"/>
+<circle cx="800" cy="100" r="170" fill="url(#sun)"/>
+<path d="M-20 42 C100 62 160 0 270 55 S410 105 480 92" fill="none" stroke="#b58a99" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+<g fill="#f7b7cd" opacity=".9">
+  <g transform="translate(80 54)"><circle r="9" cx="0" cy="-12"/><circle r="9" cx="11" cy="-3"/><circle r="9" cx="7" cy="9"/><circle r="9" cx="-7" cy="9"/><circle r="9" cx="-11" cy="-3"/><circle r="4" fill="#fff3f7"/></g>
+  <g transform="translate(410 55) scale(.8)"><circle r="9" cx="0" cy="-12"/><circle r="9" cx="11" cy="-3"/><circle r="9" cx="7" cy="9"/><circle r="9" cx="-7" cy="9"/><circle r="9" cx="-11" cy="-3"/><circle r="4" fill="#fff3f7"/></g>
+  <g transform="translate(910 48) scale(1.1)"><circle r="9" cx="0" cy="-12"/><circle r="9" cx="11" cy="-3"/><circle r="9" cx="7" cy="9"/><circle r="9" cx="-7" cy="9"/><circle r="9" cx="-11" cy="-3"/><circle r="4" fill="#fff3f7"/></g>
+</g>
+<g fill="#f4a9c3">
+  <use href="#petal" class="fall" transform="translate(190 12)"/>
+  <use href="#petal" class="fall f2" transform="translate(330 35) scale(1.2)"/>
+  <use href="#petal" class="fall f3" transform="translate(700 8) scale(.9)"/>
+  <use href="#petal" class="fall f2" transform="translate(850 100) scale(1.3)"/>
+  <use href="#petal" class="fall f3" transform="translate(550 18)"/>
+</g>
+<text x="72" y="148" font-family="Georgia,'Times New Roman',serif" font-size="58" font-style="italic" fill="#5b4a6b">Abilkaiyr Akzhigitov</text>
+<path d="M74 164 C170 174 260 158 450 166" fill="none" stroke="#e58fae" stroke-width="3" stroke-linecap="round"/>
+<text x="76" y="204" font-family="Georgia,serif" font-size="22" fill="#7a6a8c" letter-spacing="2">Information Systems · KBTU</text>
+<text x="76" y="235" font-family="Georgia,serif" font-size="17" font-style="italic" fill="#e58fae">a score still being written ♪</text>
+<g class="note" fill="#e58fae"><text x="680" y="90" font-size="35">♪</text><text x="760" y="165" font-size="28">♫</text><text x="900" y="130" font-size="32">♪</text></g>
+<g transform="translate(0 262)">
+  <rect width="1000" height="38" fill="#fffafc"/>
+  <rect class="key" x="0" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0s"/><rect class="key" x="40" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.16s"/><rect class="key" x="80" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.32s"/><rect class="key" x="120" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.48s"/><rect class="key" x="160" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.64s"/><rect class="key" x="200" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.8s"/><rect class="key" x="240" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.96s"/><rect class="key" x="280" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:1.12s"/><rect class="key" x="320" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:1.28s"/><rect class="key" x="360" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0s"/><rect class="key" x="400" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.16s"/><rect class="key" x="440" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.32s"/><rect class="key" x="480" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.48s"/><rect class="key" x="520" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.64s"/><rect class="key" x="560" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.8s"/><rect class="key" x="600" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.96s"/><rect class="key" x="640" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:1.12s"/><rect class="key" x="680" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:1.28s"/><rect class="key" x="720" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0s"/><rect class="key" x="760" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.16s"/><rect class="key" x="800" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.32s"/><rect class="key" x="840" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.48s"/><rect class="key" x="880" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.64s"/><rect class="key" x="920" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.8s"/><rect class="key" x="960" y="0" width="40" height="38" fill="#fffafc" stroke="#e8c9d4" style="animation-delay:0.96s"/>
+  <rect x="28" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="68" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="148" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="188" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="228" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="308" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="348" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="428" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="468" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="508" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="588" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="628" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="708" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="748" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="788" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="868" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="908" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/><rect x="988" y="0" width="24" height="22" rx="3" fill="#5b4a6b" opacity=".88"/>
+</g>
 </svg>

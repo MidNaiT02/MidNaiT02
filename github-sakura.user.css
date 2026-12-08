@@ -1,0 +1,75 @@
+/* ==UserStyle==
+@name         GitHub Sakura (Your Lie in April)
+@namespace    abilkaiyr.github-sakura
+@version      1.0.0
+@description  Sakura/piano theme for GitHub (dark mode): petal-shaped contribution graph, pink accents, falling petals.
+@author       Abilkaiyr
+@license      MIT
+==/UserStyle== */
+@-moz-document domain("github.com") {
+
+  /* ---------- palette (set GitHub > Settings > Appearance to a Dark theme) ---------- */
+  html[data-color-mode] {
+    --bgColor-default: #16121b !important;
+    --bgColor-muted: #1d1824 !important;
+    --bgColor-inset: #120f17 !important;
+    --borderColor-default: #3a2c3d !important;
+    --borderColor-muted: #2c2231 !important;
+    --fgColor-default: #f3e6ee !important;
+    --fgColor-muted: #b9a6b4 !important;
+
+    --fgColor-accent: #f4a9c3 !important;
+    --color-accent-fg: #f4a9c3 !important;
+    --bgColor-accent-emphasis: #d4709a !important;
+    --borderColor-accent-emphasis: #d4709a !important;
+    --color-accent-emphasis: #d4709a !important;
+
+    --button-primary-bgColor-rest: #d4709a !important;
+    --button-primary-bgColor-hover: #e58fae !important;
+    --button-primary-borderColor-rest: #e58fae !important;
+
+    /* contribution graph levels */
+    --contribution-default-bgColor-0: #1c1822 !important;
+    --contribution-default-bgColor-1: #5c2a44 !important;
+    --contribution-default-bgColor-2: #98446c !important;
+    --contribution-default-bgColor-3: #d4709a !important;
+    --contribution-default-bgColor-4: #ffb7d1 !important;
+    --color-calendar-graph-day-bg: #1c1822 !important;
+    --color-calendar-graph-day-L1-bg: #5c2a44 !important;
+    --color-calendar-graph-day-L2-bg: #98446c !important;
+    --color-calendar-graph-day-L3-bg: #d4709a !important;
+    --color-calendar-graph-day-L4-bg: #ffb7d1 !important;
+  }
+
+  body { background: radial-gradient(1200px 600px at 85% -10%, #2a1a30 0%, #16121b 60%) fixed !important; }
+
+  /* ---------- contribution graph: petal-shaped cells ---------- */
+  .ContributionCalendar-day[data-level="0"] { background-color: #1c1822 !important; outline-color: #2c2231 !important; }
+  .ContributionCalendar-day[data-level="1"] { background-color: #5c2a44 !important; }
+  .ContributionCalendar-day[data-level="2"] { background-color: #98446c !important; }
+  .ContributionCalendar-day[data-level="3"] { background-color: #d4709a !important; }
+  .ContributionCalendar-day[data-level="4"] { background-color: #ffb7d1 !important; box-shadow: 0 0 7px #ffb7d1aa; }
+  .ContributionCalendar-day:not([data-level="0"]) { border-radius: 50% 0 50% 0 !important; }
+
+  /* year selector */
+  .js-year-link.selected, .filter-list .filter-item.selected { background-color: #d4709a !important; color: #fff !important; }
+
+  /* ---------- falling petals overlay ---------- */
+  body::before, body::after {
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 1;
+    background-repeat: repeat;
+  }
+  body::before {
+    background-size: 420px 420px; opacity: .55;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cg fill='%23f4a9c3'%3E%3Cpath transform='translate(60 50) rotate(20) scale(1.6)' d='M0,-8 C6,-10 11,-2 7,5 C5,8 2,9 0,6 C-2,9 -5,8 -7,5 C-11,-2 -6,-10 0,-8Z'/%3E%3Cpath transform='translate(300 140) rotate(-40) scale(1.2)' d='M0,-8 C6,-10 11,-2 7,5 C5,8 2,9 0,6 C-2,9 -5,8 -7,5 C-11,-2 -6,-10 0,-8Z'/%3E%3Cpath transform='translate(170 300) rotate(75) scale(1.4)' d='M0,-8 C6,-10 11,-2 7,5 C5,8 2,9 0,6 C-2,9 -5,8 -7,5 C-11,-2 -6,-10 0,-8Z'/%3E%3C/g%3E%3C/svg%3E");
+    animation: sakura-a 28s linear infinite;
+  }
+  body::after {
+    background-size: 640px 640px; opacity: .35;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'%3E%3Cg fill='%23ffd3e2'%3E%3Cpath transform='translate(120 90) rotate(10) scale(2)' d='M0,-8 C6,-10 11,-2 7,5 C5,8 2,9 0,6 C-2,9 -5,8 -7,5 C-11,-2 -6,-10 0,-8Z'/%3E%3Cpath transform='translate(460 330) rotate(-60) scale(1.8)' d='M0,-8 C6,-10 11,-2 7,5 C5,8 2,9 0,6 C-2,9 -5,8 -7,5 C-11,-2 -6,-10 0,-8Z'/%3E%3C/g%3E%3C/svg%3E");
+    animation: sakura-b 46s linear infinite;
+  }
+  @keyframes sakura-a { to { background-position: 420px 840px; } }
+  @keyframes sakura-b { to { background-position: -640px 1280px; } }
+  @media (prefers-reduced-motion: reduce) { body::before, body::after { animation: none; } }
+}
