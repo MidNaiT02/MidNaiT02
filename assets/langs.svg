@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Favourite Instruments">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff5f8"/><stop offset="1" stop-color="#f1ecf7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="16" fill="url(#bg)" stroke="#efdbe5"/>
+  <circle cx="28" cy="36" r="5" fill="#e58fae" opacity="0.9"/>
+  <text x="42" y="42" font-family="Georgia, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-style="italic" fill="#c96a90">Favourite Instruments</text>
+  <line x1="28" y1="58" x2="467" y2="58" stroke="#efdbe5"/>
+  
+  <clipPath id="r"><rect x="28" y="76" width="439" height="12" rx="6"/></clipPath>
+  <g clip-path="url(#r)"><rect x="28.00" y="76" width="299.96" height="12" fill="#c96a90"/><rect x="327.46" y="76" width="55.54" height="12" fill="#e58fae"/><rect x="382.50" y="76" width="34.77" height="12" fill="#f4a9c3"/><rect x="416.77" y="76" width="30.89" height="12" fill="#b79ad1"/><rect x="447.16" y="76" width="13.56" height="12" fill="#9aa7e0"/><rect x="460.21" y="76" width="7.05" height="12" fill="#8ec5e8"/><rect x="466.77" y="76" width="0.73" height="12" fill="#a6d8c8"/></g>
+  <circle cx="33" cy="116" r="5" fill="#c96a90"/>
+  <text x="46" y="120" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5b4a6b">HTML</text>
+  <text x="218" y="120" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a89aa6">68.2%</text>
+  <circle cx="248" cy="116" r="5" fill="#e58fae"/>
+  <text x="261" y="120" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5b4a6b">Python</text>
+  <text x="433" y="120" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a89aa6">12.5%</text>
+  <circle cx="33" cy="138" r="5" fill="#f4a9c3"/>
+  <text x="46" y="142" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5b4a6b">CSS</text>
+  <text x="218" y="142" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a89aa6">7.8%</text>
+  <circle cx="248" cy="138" r="5" fill="#b79ad1"/>
+  <text x="261" y="142" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5b4a6b">JavaScript</text>
+  <text x="433" y="142" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a89aa6">6.9%</text>
+  <circle cx="33" cy="160" r="5" fill="#9aa7e0"/>
+  <text x="46" y="164" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5b4a6b">TypeScript</text>
+  <text x="218" y="164" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a89aa6">3.0%</text>
+  <circle cx="248" cy="160" r="5" fill="#8ec5e8"/>
+  <text x="261" y="164" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5b4a6b">Java</text>
+  <text x="433" y="164" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a89aa6">1.5%</text>
+  <circle cx="33" cy="182" r="5" fill="#a6d8c8"/>
+  <text x="46" y="186" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5b4a6b">Other</text>
+  <text x="218" y="186" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a89aa6">0.1%</text>
+</svg>

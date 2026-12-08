@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Performance Stats">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff5f8"/><stop offset="1" stop-color="#f1ecf7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="16" fill="url(#bg)" stroke="#efdbe5"/>
+  <circle cx="28" cy="36" r="5" fill="#e58fae" opacity="0.9"/>
+  <text x="42" y="42" font-family="Georgia, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-style="italic" fill="#c96a90">Performance Stats</text>
+  <line x1="28" y1="58" x2="467" y2="58" stroke="#efdbe5"/>
+  
+  <text x="28" y="94" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#5b4a6b">111</text>
+  <text x="28" y="109" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a89aa6">Commits · past year</text>
+  <text x="243" y="94" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#5b4a6b">1</text>
+  <text x="243" y="109" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a89aa6">Pull requests</text>
+  <text x="28" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#5b4a6b">2</text>
+  <text x="28" y="147" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a89aa6">Issues</text>
+  <text x="243" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#5b4a6b">1</text>
+  <text x="243" y="147" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a89aa6">Stars earned</text>
+  <text x="28" y="170" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#5b4a6b">1</text>
+  <text x="28" y="185" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a89aa6">Contributed to</text>
+  <text x="243" y="170" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#5b4a6b">8</text>
+  <text x="243" y="185" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a89aa6">Public repos</text>
+</svg>
