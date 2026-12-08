@@ -2,6 +2,8 @@
 
 <img src="assets/banner.svg" alt="Animated spring sonata: sakura tree, moving violin bow sending air waves, and piano keys creating water ripples" width="100%"/>
 
+[**▶ Open the interactive Spring Sonata**](https://github.com/MidNaiT02/MidNaiT02/tree/main/sonata) · Play all 88 piano keys, create water ripples, and watch Kaori’s particle farewell.
+
 <a href="https://github.com/MidNaiT02">
   <img src="https://readme-typing-svg.demolab.com?font=Georgia&italic=true&size=22&duration=3200&pause=900&color=E58FAE&center=true&vCenter=true&width=680&lines=Information+Systems+%40+KBTU;Python+%C2%B7+Java+%C2%B7+JavaScript+%C2%B7+SQL;Building+software+that+solves+real+problems;Every+commit+is+a+note+in+the+score" alt="typing introduction"/>
 </a>
