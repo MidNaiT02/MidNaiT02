@@ -9,7 +9,7 @@
   <text x="42" y="42" font-family="Georgia, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-style="italic" fill="#c96a90">Performance Stats</text>
   <line x1="28" y1="58" x2="467" y2="58" stroke="#efdbe5"/>
   
-  <text x="28" y="94" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#5b4a6b">111</text>
+  <text x="28" y="94" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#5b4a6b">121</text>
   <text x="28" y="109" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a89aa6">Commits · past year</text>
   <text x="243" y="94" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#5b4a6b">1</text>
   <text x="243" y="109" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a89aa6">Pull requests</text>
