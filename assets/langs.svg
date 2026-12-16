@@ -10,7 +10,7 @@
   <line x1="28" y1="58" x2="467" y2="58" stroke="#efdbe5"/>
   
   <clipPath id="r"><rect x="28" y="76" width="439" height="12" rx="6"/></clipPath>
-  <g clip-path="url(#r)"><rect x="28.00" y="76" width="288.93" height="12" fill="#c96a90"/><rect x="316.43" y="76" width="71.83" height="12" fill="#e58fae"/><rect x="387.77" y="76" width="32.78" height="12" fill="#f4a9c3"/><rect x="420.05" y="76" width="28.90" height="12" fill="#b79ad1"/><rect x="448.45" y="76" width="12.70" height="12" fill="#9aa7e0"/><rect x="460.66" y="76" width="6.62" height="12" fill="#8ec5e8"/><rect x="466.78" y="76" width="0.72" height="12" fill="#a6d8c8"/></g>
+  <g clip-path="url(#r)"><rect x="28.00" y="76" width="288.97" height="12" fill="#c96a90"/><rect x="316.47" y="76" width="71.82" height="12" fill="#e58fae"/><rect x="387.79" y="76" width="32.78" height="12" fill="#f4a9c3"/><rect x="420.06" y="76" width="28.90" height="12" fill="#b79ad1"/><rect x="448.46" y="76" width="12.70" height="12" fill="#9aa7e0"/><rect x="460.66" y="76" width="6.62" height="12" fill="#8ec5e8"/><rect x="466.78" y="76" width="0.72" height="12" fill="#a6d8c8"/></g>
   <circle cx="33" cy="116" r="5" fill="#c96a90"/>
   <text x="46" y="120" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5b4a6b">HTML</text>
   <text x="218" y="120" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#a89aa6">65.7%</text>
